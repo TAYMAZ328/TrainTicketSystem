@@ -447,11 +447,11 @@ class Station:
 
         match wagon_type:
             case "normal":
-                pdf.image(os.path.join(script_dir, "normal.jpg"), x=0, y=0, w=210, h=297)
+                pdf.image(os.path.join(script_dir, "pics\\normal.jpg"), x=0, y=0, w=210, h=297)
             case "special":
-                pdf.image(os.path.join(script_dir, "special.jpg"), x=0, y=0, w=210, h=297)
+                pdf.image(os.path.join(script_dir, "pics\\special.jpg"), x=0, y=0, w=210, h=297)
             case "vip":
-                pdf.image(os.path.join(script_dir, "vip.jpg"), x=0, y=0, w=210, h=297)
+                pdf.image(os.path.join(script_dir, "pics\\vip.jpg"), x=0, y=0, w=210, h=297)
 
         pdf.set_font("Arial", size=10)
         pdf.set_text_color(0, 0, 0)
