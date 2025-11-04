@@ -1,4 +1,5 @@
 # TrainTicketSystem
+A modular desktop application for simulating train operations using rule-based logic. Built collaboratively: `TAYMAZ328` developed the core engine and backend logic, while the UI was designed by `AmirsobhanParsa`. The app evaluates train states, manages ticketing, and other train-related actions based on operational rules. 
 
 ## Train Management
 - Unique Train Configuration: Each train with distinct routes, capacities, and pricing
