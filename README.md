@@ -43,6 +43,7 @@ A modular desktop application for simulating train operations using rule-based l
 ## User Interface
 - Modern GUI: Intuitive graphical interface for all operations
 - User-friendly Design: Streamlined workflow for ticket agents and administrators
+- Ticket PDF Generation: Professional PDF design and elegant ticket layouts
 ---
 
 ## Installation
